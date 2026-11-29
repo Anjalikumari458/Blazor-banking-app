@@ -15,7 +15,7 @@ This project was developed to learn ASP.NET Core Blazor, C# OOP concepts, and we
 
 ## 🔗 Repository
 
-https://github.com/anuragsharma0007/BankManagementCl-Blazor
+https://github.com/Anjalikumari458/Blazor-banking-app.git
 
 
 ## ✨ Features
