@@ -135,8 +135,8 @@ BlazorBank/
 ### Run from the terminal
 
 ```bash
-git clone https://github.com/anuragsharma0007/BankManagementCl-Blazor.git
-cd BankManagementCl-Blazor/BlazorBank
+git clone https://github.com/Anjalikumari458/Blazor-banking-app.git
+cd BankManagementCl-Blazor/Blazor-Banking-app
 dotnet restore
 dotnet run
 ```
